@@ -1,1 +1,0 @@
-https://chatgpt.com/share/6b2fc7a4-3010-83e8-9fc1-25c0afa748f8
